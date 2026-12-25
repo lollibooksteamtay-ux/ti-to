@@ -23,6 +23,6 @@
   const FRIENDS = [['🐰', 'thỏ'], ['🐥', 'gà con'], ['🐼', 'gấu trúc'], ['🐸', 'ếch'], ['🦊', 'cáo'], ['🐧', 'chim cánh cụt'], ['🐨', 'gấu túi'], ['🐵', 'khỉ'],
     ['🦁', 'sư tử'], ['🐘', 'voi'], ['🦒', 'hươu cao cổ'], ['🐢', 'rùa'], ['🦉', 'cú mèo'], ['🐹', 'chuột nhỏ'], ['🦔', 'nhím'], ['🐬', 'cá heo'],
     ['🦋', 'bướm'], ['🐞', 'bọ rùa'], ['🐙', 'bạch tuộc'], ['🦖', 'khủng long']];
-  const api = { ITEMS, FRIENDS, THINGS: ['🍎', '⭐', '🚗', '🎈', '🐥', '🍓', '⚽', '🌸'], MAX_LEVEL: 2 };
+  const api = { ITEMS, FRIENDS, THINGS: ['🍎', '⭐', '🚗', '🎈', '🐥', '🍓', '⚽', '🌸'], MAX_LEVEL: 2, GAPS: [4, 3, 1] };
   if (typeof module !== 'undefined') module.exports = api; else root.DATA = api;
 })(this);
